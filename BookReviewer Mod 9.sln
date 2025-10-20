@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookReviewer Mod 9", "BookReviewer Mod 9.csproj", "{259B0752-4917-452D-91A1-28423D78EDAD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{259B0752-4917-452D-91A1-28423D78EDAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{259B0752-4917-452D-91A1-28423D78EDAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{259B0752-4917-452D-91A1-28423D78EDAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{259B0752-4917-452D-91A1-28423D78EDAD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B4B27F41-5F46-44C6-9F22-BF5A84289414}
+	EndGlobalSection
+EndGlobal
